@@ -1,0 +1,18 @@
+# Scan reports and generated artifacts
+reports/
+*.html
+
+# Legacy root-level outputs
+subs.txt
+alive.txt
+urls.txt
+js.txt
+js_check.txt
+js_valid.txt
+parameters.txt
+xnlinkfinder.html
+
+# PowerShell/editor noise
+*.log
+.vscode/
+.idea/
